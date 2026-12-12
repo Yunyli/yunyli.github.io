@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yunyi Li — Trustworthy AI · NUS</title>
+  <meta name="description" content="Yunyi Li is an Assistant Professor of Information Systems and Analytics at the National University of Singapore, researching trustworthy AI, label bias, and data integrity.">
+  <meta property="og:title" content="Yunyi Li — Trustworthy AI">
+  <meta property="og:description" content="Assistant Professor, Information Systems and Analytics, National University of Singapore.">
+  <meta property="og:image" content="assets/img/portrait-studio.jpg">
+  <meta name="theme-color" content="#F6EEE3">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Crimson+Pro:ital,wght@0,500;0,600;0,700;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== Floating pill navigation ===== -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="#top">Yunyi Li<span class="nav__dot" aria-hidden="true">.</span></a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span class="sr-only">Menu</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#publications">Publications</a></li>
+        <li><a href="#teaching">Teaching</a></li>
+        <li><a href="#cv">CV</a></li>
+        <li><a class="nav__cta" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== Hero / About ===== -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <span id="top" class="anchor-top"></span>
+      <div class="container">
+        <p class="eyebrow">About</p>
+        <div class="about__grid">
+          <figure class="about__photo reveal">
+            <img src="assets/img/portrait-studio.jpg" width="1400" height="933" alt="Portrait of Yunyi Li in a white shirt, arms crossed, against a grey studio backdrop">
+            <figcaption class="tag tag--solid">Asst. Professor · NUS DISA</figcaption>
+          </figure>
+
+          <div class="about__text reveal">
+            <h1 class="display" id="about-title">Making AI trustworthy,<br><em>starting with the labels it learns from.</em></h1>
+
+            <p class="lede">I'm <strong>Yunyi Li</strong>, an Assistant Professor in the <strong>Department of Information Systems and Analytics</strong> at the <strong>National University of Singapore</strong>. I study how biased and erroneous labels quietly shape AI systems, and I build methods that detect, explain, and correct those errors so that data-driven decisions serve people fairly.</p>
+
+            <p>My work sits at the meeting point of data integrity, algorithmic fairness, human–AI interaction, and interpretable machine learning. I earned my Ph.D. in Information Systems (Computational Data Science) at the <a href="https://www.mccombs.utexas.edu/" target="_blank" rel="noopener">McCombs School of Business, UT Austin</a>, advised by <a href="https://maytals.com/" target="_blank" rel="noopener">Maytal Saar-Tsechansky</a> and <a href="https://mariadearteaga.com/" target="_blank" rel="noopener">Maria De-Arteaga</a>. Before that, I received an M.S. in Informatics and a B.B.A. in Business Analytics (with Honors) from the University of Iowa.</p>
+
+            <aside class="recruit" aria-labelledby="recruit-title">
+              <h2 class="recruit__title" id="recruit-title"><span class="recruit__mark">I'm recruiting</span></h2>
+              <p class="recruit__text">Interested in trustworthy AI, data integrity, fairness, and human–AI collaboration? Experience with AI agents, machine learning, or theories of human behavior is a plus.</p>
+              <ul class="recruit__chips">
+                <li class="recruit__chip">Research assistants</li>
+                <li class="recruit__chip">Research fellows</li>
+                <li><a class="recruit__cta" href="#contact">Get in touch <span aria-hidden="true">→</span></a></li>
+              </ul>
+            </aside>
+
+            <ul class="chips" aria-label="Research interests">
+              <li>Trustworthy AI</li><li>Label Bias</li><li>Data Integrity</li><li>Algorithmic Fairness</li><li>Human–AI Collaboration</li><li>Interpretable ML</li>
+            </ul>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Research ===== -->
+    <section class="section research" id="research" aria-labelledby="research-title">
+      <div class="container">
+        <p class="eyebrow">Research</p>
+        <div class="section-head">
+          <h2 class="h2" id="research-title">Building AI people can trust,<br><span class="accent">from the data it learns from to the decisions it shapes.</span></h2>
+        </div>
+
+        <div class="themes">
+          <article class="theme reveal">
+            <p class="theme__num">01</p>
+            <h3 class="theme__title">Label bias &amp; data integrity</h3>
+            <p>Labels often reflect who did the labeling and how. I characterize these systematic errors and their downstream harms, from hiring to healthcare, and show why they stay invisible to standard evaluation.</p>
+            <p class="theme__refs">Notices of the AMS, 2024 · ISR (under revision)</p>
+          </article>
+          <article class="theme reveal">
+            <p class="theme__num">02</p>
+            <h3 class="theme__title">When more data leads us astray</h3>
+            <p>Collecting more data is the default fix, but under label bias it can make models worse. I design data acquisition and mislabeling-detection methods, such as Decoupled Confident Learning (DeCoLe), that account for bias explicitly.</p>
+            <p class="theme__refs">HCOMP 2022 · arXiv 2025</p>
+          </article>
+          <article class="theme reveal">
+            <p class="theme__num">03</p>
+            <h3 class="theme__title">Human–AI collaboration &amp; interpretability</h3>
+            <p>Trustworthy systems need people in the loop who understand them. I study human–LLM collaboration for scalable annotation, how AI should communicate its uncertainty, and models that are interpretable by design.</p>
+            <p class="theme__refs">INFORMS JoC 2025</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Experience (dark) ===== -->
+    <section class="section section--dark experience" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">Experience</p>
+        <h2 class="h2 h2--xl" id="experience-title">A decade of research.</h2>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="job__main">
+              <p class="job__num">01</p>
+              <h3 class="job__title">Assistant Professor</h3>
+              <p class="job__org">Department of Information Systems and Analytics · National University of Singapore</p>
+              <p class="job__desc">Leading research on trustworthy AI, data integrity, and human–AI collaboration, and building a group of research assistants and fellows working on these problems.</p>
+            </div>
+            <div class="job__meta">
+              <p class="job__date">2026 — Present</p>
+              <ul class="tags"><li>Trustworthy AI</li><li>Faculty</li></ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__main">
+              <p class="job__num">02</p>
+              <h3 class="job__title">Graduate Researcher</h3>
+              <p class="job__org">McCombs School of Business · The University of Texas at Austin</p>
+              <p class="job__desc">Ph.D. research on trustworthy AI and data quality: understanding and mitigating label errors. Dean's Fellow, 2020–2025.</p>
+              <ul class="bullets">
+                <li>Led <strong>More Data Can Lead Us Astray</strong>, on active data acquisition under label bias (HCOMP 2022)</li>
+                <li>Invited, first-authored article <strong>Label Bias: A Pervasive and Invisibilized Problem</strong> in the Notices of the AMS</li>
+                <li>Proposed <strong>Decoupled Confident Learning (DeCoLe)</strong>, a principled framework for bias-aware mislabeling detection</li>
+              </ul>
+            </div>
+            <div class="job__meta">
+              <p class="job__date">Aug 2020 — 2026</p>
+              <ul class="tags"><li>Label Bias</li><li>Fairness</li><li>Active Learning</li></ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__main">
+              <p class="job__num">03</p>
+              <h3 class="job__title">Research Assistant</h3>
+              <p class="job__org">Department of Statistics · The University of Iowa</p>
+              <p class="job__desc">Statistical learning on electronic health records to cluster advanced-cancer patients by multimorbidity profile. Designed a kernel-based distance for EHR data and applied Gaussian processes and Gibbs sampling.</p>
+            </div>
+            <div class="job__meta">
+              <p class="job__date">Dec 2018 — May 2020</p>
+              <ul class="tags"><li>Gaussian Processes</li><li>EHR</li></ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__main">
+              <p class="job__num">04</p>
+              <h3 class="job__title">Research Intern</h3>
+              <p class="job__org">Carver College of Medicine · The University of Iowa</p>
+              <p class="job__desc">Analysis and visualization of single-molecule long-read sequencing data, using hidden Markov models and genome-scale Rcircos plots (Genome Research, 2019).</p>
+            </div>
+            <div class="job__meta">
+              <p class="job__date">May — Sep 2018</p>
+              <ul class="tags"><li>Genomics</li><li>HMM</li></ul>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job__main">
+              <p class="job__num">05</p>
+              <h3 class="job__title">Research Project Lead</h3>
+              <p class="job__org">Tippie College of Business · The University of Iowa</p>
+              <p class="job__desc">Built a self-exciting spatio-temporal model to predict the next locations of serial crimes, with the Cambridge, MA Police Department. Presented at the NeurIPS 2018 AI for Social Good workshop.</p>
+            </div>
+            <div class="job__meta">
+              <p class="job__date">Dec 2016 — Jul 2018</p>
+              <ul class="tags"><li>AI for Social Good</li><li>Spatio-temporal</li></ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Publications ===== -->
+    <section class="section publications" id="publications" aria-labelledby="pubs-title">
+      <div class="container">
+        <p class="eyebrow">Publications</p>
+        <div class="section-head">
+          <h2 class="h2" id="pubs-title">Publications</h2>
+          <p class="section-head__note">For the latest list, see <a href="https://scholar.google.com/citations?user=CFr9QYMAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
+        </div>
+
+        <div class="pub-filter" role="group" aria-label="Filter publications">
+          <button type="button" class="pub-filter__btn" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="pub-filter__btn" data-filter="first" aria-pressed="false">First author</button>
+          <button type="button" class="pub-filter__btn" data-filter="journal" aria-pressed="false">Journal</button>
+          <button type="button" class="pub-filter__btn" data-filter="conference" aria-pressed="false">Conference</button>
+        </div>
+        <p class="sr-only" id="pub-count" aria-live="polite"></p>
+
+        <ol class="pubs">
+          <li class="pub" data-year="2025" data-type="journal first">
+            <p class="pub__year">2025</p>
+            <div class="pub__body">
+              <span class="pub__venue">ISR</span>
+              <h3 class="pub__title">Bias-Aware Mislabeling Detection via Decoupled Confident Learning</h3>
+              <p class="pub__authors"><b>Y. Li</b>, M. De-Arteaga, M. Saar-Tsechansky</p>
+              <p class="pub__where">Information Systems Research, under major revision</p>
+              <p class="pub__links"><a href="https://arxiv.org/abs/2507.07216" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+          <li class="pub" data-year="2025" data-type="journal">
+            <p class="pub__year" aria-hidden="true"></p>
+            <div class="pub__body">
+              <span class="pub__venue">IJOC</span>
+              <h3 class="pub__title">PIE — Partially Interpretable Estimators with Refinement</h3>
+              <p class="pub__authors">T. Wang, J. Yang, <b>Y. Li</b>, B. Wang</p>
+              <p class="pub__where">INFORMS Journal on Computing, 2025</p>
+              <p class="pub__links"><a href="https://doi.org/10.1287/ijoc.2022.0098" target="_blank" rel="noopener">DOI</a></p>
+            </div>
+          </li>
+          <li class="pub" data-year="2024" data-type="journal first">
+            <p class="pub__year">2024</p>
+            <div class="pub__body">
+              <span class="pub__venue">AMS Notices</span>
+              <h3 class="pub__title">Label Bias: A Pervasive and Invisibilized Problem</h3>
+              <p class="pub__authors"><b>Y. Li</b>, M. De-Arteaga, M. Saar-Tsechansky</p>
+              <p class="pub__where">Notices of the American Mathematical Society, 2024</p>
+              <p class="pub__links"><a href="https://www.ams.org/journals/notices/202408/rnoti-p1069.pdf" target="_blank" rel="noopener">PDF</a></p>
+            </div>
+          </li>
+          <li class="pub" data-year="2023" data-type="journal">
+            <p class="pub__year">2023</p>
+            <div class="pub__body">
+              <span class="pub__venue">Stat</span>
+              <h3 class="pub__title">Gaussian process regression and classification using International Classification of Disease codes as covariates</h3>
+              <p class="pub__authors">S. Srivastava, Z. Xu, <b>Y. Li</b>, W. N. Street, S. Gilbertson-White</p>
+              <p class="pub__where">Stat, 2023</p>
+              <p class="pub__links"><a href="https://onlinelibrary.wiley.com/doi/full/10.1002/sta4.618" target="_blank" rel="noopener">Paper</a></p>
+            </div>
+          </li>
+          <li class="pub" data-year="2022" data-type="conference first">
+            <p class="pub__year">2022</p>
+            <div class="pub__body">
+              <span class="pub__venue">HCOMP</span>
+              <h3 class="pub__title">When More Data Lead Us Astray: Active Data Acquisition in the Presence of Label Bias</h3>
+              <p class="pub__authors"><b>Y. Li</b>, M. De-Arteaga, M. Saar-Tsechansky</p>
+              <p class="pub__where">AAAI Conference on Human Computation and Crowdsourcing, 2022</p>
+              <p class="pub__links"><a href="https://ojs.aaai.org/index.php/HCOMP/article/view/21994" target="_blank" rel="noopener">Paper</a></p>
+            </div>
+          </li>
+          <li class="pub" data-year="2020" data-type="journal">
+            <p class="pub__year">2020</p>
+            <div class="pub__body">
+              <span class="pub__venue">JPSM</span>
+              <h3 class="pub__title">Multimorbidity and Cancer: Using Electronic Health Record (EHR) Data to Cluster Patients in Multimorbidity Phenotypes</h3>
+              <p class="pub__authors">S. Gilbertson-White, S. Srivastava, <b>Y. Li</b>, E. Laures, S. Saeidzadeh, C. Yeung, S. Chae</p>
+              <p class="pub__where">Journal of Pain and Symptom Management, 2020</p>
+              <p class="pub__links"><a href="https://www.jpsmjournal.com/article/S0885-3924(20)30452-8/fulltext" target="_blank" rel="noopener">GP735</a><a href="https://www.jpsmjournal.com/article/S0885-3924(19)31053-X/fulltext" target="_blank" rel="noopener">S787</a></p>
+            </div>
+          </li>
+          <li class="pub" data-year="2019" data-type="journal">
+            <p class="pub__year">2019</p>
+            <div class="pub__body">
+              <span class="pub__venue">Genome Research</span>
+              <h3 class="pub__title">Single-molecule long-read sequencing reveals the chromatin basis of gene expression</h3>
+              <p class="pub__authors">Y. Wang, A. Wang, Z. Liu, A. Thurman, L. Powers, M. Zou, A. Hefel, <b>Y. Li</b>, J. Zabner, K. F. Au</p>
+              <p class="pub__where">Genome Research, 2019</p>
+              <p class="pub__links"><a href="https://genome.cshlp.org/content/29/8/1329.short" target="_blank" rel="noopener">Paper</a></p>
+            </div>
+          </li>
+          <li class="pub" data-year="2018" data-type="conference first">
+            <p class="pub__year">2018</p>
+            <div class="pub__body">
+              <span class="pub__venue">NeurIPS AI4SG</span>
+              <h3 class="pub__title">Next Hit Predictor: Self-Exciting Risk Modeling for Predicting Next Locations of Serial Crimes</h3>
+              <p class="pub__authors"><b>Y. Li</b>, T. Wang</p>
+              <p class="pub__where">AI for Social Good Workshop, NeurIPS 2018</p>
+              <p class="pub__links"><a href="https://arxiv.org/abs/1812.05224" target="_blank" rel="noopener">arXiv</a></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Teaching ===== -->
+    <section class="section teaching" id="teaching" aria-labelledby="teaching-title">
+      <div class="container">
+        <p class="eyebrow">Teaching</p>
+        <div class="teaching__grid">
+          <div class="teaching__intro reveal">
+            <h2 class="h2" id="teaching-title">Teaching AI with its ethics built in.</h2>
+            <figure class="teaching__photo">
+              <img src="assets/img/graduation-ut-austin.jpg" width="933" height="1400" loading="lazy" alt="Yunyi Li in doctoral regalia in front of the UT Austin Tower and Littlefield Fountain">
+              <figcaption>Ph.D. commencement, The University of Texas at Austin</figcaption>
+            </figure>
+          </div>
+
+          <div class="courses reveal">
+            <h3 class="courses__school">The University of Texas at Austin</h3>
+            <ul class="course-list">
+              <li><span class="course__code">MIS 281N</span><span class="course__name">Artificial Intelligence &amp; Machine Learning for Executives</span><span class="course__term">Spring 2025 · TA</span></li>
+              <li><span class="course__code">MIS 301</span><span class="course__name">Intro to Information Technology Management</span><span class="course__term">Spring 2025 · TA</span></li>
+              <li><span class="course__code">BAX 372</span><span class="course__name">Ethics of AI</span><span class="course__term">Spring 2024 · TA &amp; Course Co-designer</span></li>
+              <li><span class="course__code">MIS 304</span><span class="course__name">Intro to Problem Solving and Programming</span><span class="course__term">Fall 2020 &amp; Fall 2022 · TA</span></li>
+            </ul>
+
+            <h3 class="courses__school">The University of Iowa</h3>
+            <ul class="course-list">
+              <li><span class="course__code">MSCI 6070</span><span class="course__name">Data Science</span><span class="course__term">Spring 2020 · TA</span></li>
+              <li><span class="course__code">MSCI 4220</span><span class="course__name">Advanced Database Management &amp; Big Data</span><span class="course__term">Spring 2020 · TA</span></li>
+              <li><span class="course__code">MSCI 6050</span><span class="course__name">Data Management and Visual Analytics</span><span class="course__term">Fall 2018 · TA</span></li>
+              <li><span class="course__code">Summer</span><span class="course__name">Big Data Summer School</span><span class="course__term">2017 &amp; 2018 · Student Mentor</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CV ===== -->
+    <section class="section cv" id="cv" aria-labelledby="cv-title">
+      <div class="container">
+        <p class="eyebrow">Curriculum Vitae</p>
+        <div class="section-head">
+          <h2 class="h2" id="cv-title">CV at a glance</h2>
+          <a class="btn" href="assets/Yunyi_Li_CV.pdf" target="_blank" rel="noopener">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14"/></svg>
+            Download full CV (PDF)
+          </a>
+        </div>
+
+        <div class="cv__grid">
+          <div class="cv__block reveal">
+            <h3 class="cv__heading">Education</h3>
+            <dl class="cv-list">
+              <div><dt>2026</dt><dd><strong>Ph.D., Information, Risk &amp; Operations Management</strong><span>The University of Texas at Austin</span><span class="muted">Thesis: Trustworthy AI and Data Quality: Understanding and Mitigating Label Errors</span></dd></div>
+              <div><dt>2020</dt><dd><strong>M.S., Informatics – Information Science</strong><span>The University of Iowa</span></dd></div>
+              <div><dt>2018</dt><dd><strong>B.B.A., Business Analytics, with Honors (top 1%)</strong><span>The University of Iowa</span><span class="muted">Large Data Analysis Certificate</span></dd></div>
+            </dl>
+          </div>
+
+          <div class="cv__block reveal">
+            <h3 class="cv__heading">Selected awards</h3>
+            <dl class="cv-list">
+              <div><dt>2020–25</dt><dd><strong>McCombs Dean's Fellowship</strong><span>UT Austin</span></dd></div>
+              <div><dt>2022</dt><dd><strong>Good Systems Award for Ethical AI Research</strong><span>UT Austin</span></dd></div>
+              <div><dt>2021</dt><dd><strong>Machine Learning Laboratory Research Grant</strong><span>UT Austin</span></dd></div>
+              <div><dt>2019</dt><dd><strong>Graduate College Research Fund</strong><span>The University of Iowa</span></dd></div>
+              <div><dt>2017–18</dt><dd><strong>NSF Big Data Grant</strong><span>The University of Iowa</span></dd></div>
+              <div><dt>2018</dt><dd><strong>Carol Fethke Honors Scholarship</strong><span>The University of Iowa</span></dd></div>
+            </dl>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Beyond research ===== -->
+    <section class="beyond" aria-labelledby="beyond-title">
+      <div class="beyond__media">
+        <img src="assets/img/tetons.jpg" width="2000" height="1333" loading="lazy" alt="Snow-capped Teton mountains reflected in a still river under a blue sky">
+      </div>
+      <div class="container beyond__inner">
+        <div class="beyond__row">
+          <div class="beyond__card reveal">
+            <p class="eyebrow">Beyond research</p>
+            <h2 class="h3" id="beyond-title">Off the clock</h2>
+            <p>Away from the data, you'll find me on a ski slope, at a table tennis table, or at the piano.</p>
+          </div>
+          <figure class="hobby reveal">
+            <div class="hobby__frame"><img class="hobby__img hobby__img--tt" src="assets/img/table-tennis.jpg" width="1400" height="935" loading="lazy" alt="Yunyi in a University of Iowa jersey, preparing to serve at a table tennis match"></div>
+            <figcaption class="hobby__label">Table tennis</figcaption>
+          </figure>
+          <figure class="hobby reveal">
+            <div class="hobby__frame"><img class="hobby__img hobby__img--ski" src="assets/img/skiing.jpg" width="1400" height="1050" loading="lazy" alt="Yunyi skiing down a steep, sunlit snow slope above a mountain valley"></div>
+            <figcaption class="hobby__label">Skiing</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact (dark) ===== -->
+    <section class="section section--dark contact" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="eyebrow eyebrow--light">Contact</p>
+        <div class="contact__grid">
+          <div>
+            <h2 class="h2 h2--xl" id="contact-title">Let's talk about<br><span class="accent">trustworthy AI.</span></h2>
+            <!-- Spam protection: the address is stored reversed and assembled by js/main.js.
+                 Without JavaScript, visitors see the "[at] / [dot]" form below. -->
+            <a class="btn btn--light js-email" href="#contact" data-u="ilynuy" data-d="gs.ude.sun">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              <span class="js-email__text">yunyli at nus dot edu dot sg</span>
+            </a>
+          </div>
+
+          <div class="contact__side">
+            <div class="contact__block">
+              <p class="contact__label">Office</p>
+              <address>Department of Information Systems and Analytics<br>School of Computing, National University of Singapore<br>13 Computing Drive, Singapore 117417</address>
+            </div>
+            <div class="contact__block">
+              <p class="contact__label">Elsewhere</p>
+              <ul class="social">
+                <li><a href="https://scholar.google.com/citations?user=CFr9QYMAAAAJ" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9L12 3zm-6.18 9.73v4L12 21l6.18-4.27v-4L12 16l-6.18-3.27z"/></svg>
+                  Google Scholar</a></li>
+                <li><a href="https://www.linkedin.com/in/yunyi-li/" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.6 8.65 22 11.3 22 14.7V21h-4v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V21h-4V9z"/></svg>
+                  LinkedIn</a></li>
+                <li><a href="https://twitter.com/Li_Yun_Yi" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.75 3h3.07l-6.71 7.67L22 21h-6.18l-4.84-6.33L5.44 21H2.37l7.18-8.2L2 3h6.34l4.37 5.78L17.75 3zm-1.08 16.2h1.7L7.4 4.73H5.58l11.09 14.47z"/></svg>
+                  X / Twitter</a></li>
+                <li><a href="assets/Yunyi_Li_CV.pdf" target="_blank" rel="noopener">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg>
+                  Curriculum Vitae</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p><span class="footer__name">Yunyi Li</span> · Trustworthy AI · National University of Singapore</p>
+      <p class="muted">© <span id="year">2026</span> Yunyi Li</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
