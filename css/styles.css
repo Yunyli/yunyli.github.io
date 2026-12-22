@@ -432,3 +432,14 @@ address { font-style: normal; }
   .hobby { padding: 8px 8px 10px; }
   .teaching__photo { max-width: none; }
 }
+/* Mountain video introduction */
+.video-hero { position: relative; display: grid; place-items: center; min-height: 100vh; min-height: 100svh; padding: 8rem 1.5rem 5rem; overflow: hidden; isolation: isolate; text-align: center; color: #fff; background: #182b35; }
+.video-hero__video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.video-hero::after { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(10, 19, 25, .30), rgba(10, 19, 25, .56)); }
+.video-hero__content { position: relative; z-index: 2; max-width: 52rem; }
+.video-hero__eyebrow { margin: 0 0 1.25rem; font-family: var(--font-mono); font-size: .85rem; letter-spacing: .18em; text-transform: uppercase; color: #fff; }
+.video-hero__content h2 { margin: 0 0 1.25rem; font-family: var(--font-display); font-weight: 600; font-size: clamp(3.2rem, 8vw, 7rem); line-height: 1; color: #fff; }
+.video-hero__content p:not(.video-hero__eyebrow) { margin: 0 0 2rem; font-size: clamp(1rem, 2vw, 1.25rem); line-height: 1.6; color: #fff; }
+.video-hero__content a { display: inline-block; padding: .8rem 1.4rem; border: 1px solid rgba(255, 255, 255, .8); border-radius: 999px; color: #fff; text-decoration: none; transition: background .2s, color .2s; }
+.video-hero__content a:hover, .video-hero__content a:focus-visible { background: #fff; color: #182b35; }
+@media (prefers-reduced-motion: reduce) { .video-hero__video { display: none; } .video-hero__content a { transition: none; } }
